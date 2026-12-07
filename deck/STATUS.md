@@ -32,7 +32,7 @@
 - `discussion/week1_cuesheet.docx` / `.pdf`: 1회차 큐시트(오픈 18:30, 오프닝 20분 추가, 발제 35분, 노란 칸 채워야 함)
 - `discussion/week1_screen.pptx`: 1회차 화면 자료 25장(오늘 순서, 화가 소개, 그림 읽기, 화가 구분 게임 15장, 정답). **도판 칸은 비어 있음**
 - `discussion/week1_low_reading.docx` / `.pdf`: 읽은 사람이 적을 때 쓰는 진행 방식과 화가 세 명 한 장 요약
-- `instagram/`: 자주 묻는 질문 카드 5장 + 캡션
+- `instagram/faq/`(자주 묻는 질문), `instagram/club/`(문득클럽 소개), `instagram/session1/`(1회차 소개): 카드 5장 + 캡션 각각. 올리는 순서 제안: 클럽 소개 → 1회차 소개 → 자주 묻는 질문
 - `discussion/week1_discussion.md`, `week2_discussion.md`: 1·2회차 읽을 범위와 발제문 (쪽수는 책에서 확인 필요). 2회차에는 시대 구분 지도(`week2_timeline.png`/`.pdf`)가 같이 있음
 - `_build/`: 만드는 데 쓴 스크립트 (신경 쓰지 않아도 됩니다)
 

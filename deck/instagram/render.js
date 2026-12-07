@@ -1,7 +1,9 @@
+// 사용법: node render.js <html 경로> <출력 폴더> <장 수>
 const { chromium } = require("playwright");
 (async () => {
+  const [html, outdir, n] = process.argv.slice(2);
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 1 });
-  await p.goto("file://" + process.argv[2]); await p.waitForTimeout(500);
-  for (let i = 1; i <= 5; i++) { const el = await p.$("#c" + i); await el.screenshot({ path: `${process.argv[3]}/card-${i}.png` }); }
+  await p.goto("file://" + html); await p.waitForTimeout(500);
+  for (let i = 1; i <= Number(n); i++) { const el = await p.$("#c" + i); await el.screenshot({ path: `${outdir}/card-${i}.png` }); }
   await b.close();
 })();
