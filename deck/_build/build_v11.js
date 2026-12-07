@@ -28,7 +28,7 @@ circ(s, 9.5, 0.6, 3.5, C.accent1, "빛-외곽", 85); circ(s, 10.05, 1.15, 2.4, C
 T(s, "문득클럽 · 파일럿 프로그램 기획안", { x: 0.8, y: 0.9, w: 8, h: 0.45, fontSize: 20, bold: true, color: C.accent1 });
 s.addText("벨라스케스 보러 가기 전, 책으로 친해지기", { placeholder: "title" });
 T(s, "《스페인 미술 500년: 빛과 어둠의 연대기》", { x: 0.8, y: 3.8, w: 10, h: 0.55, fontSize: 24, color: C.background1 });
-[["1", "12/16 (수)", "19:00 · 책 읽기"], ["2", "12/30 (수)", "19:00 · 책 읽기"], ["3", "1/13 (수)", "19:00 · 전시와 해설"]].forEach((w, i) => {
+[["1", "12/16 (수)", "19:00 · 책 읽기"], ["2", "12/23 (수)", "19:00 · 책 읽기"], ["3", "12/30 (수)", "19:00 · 전시와 해설"]].forEach((w, i) => {
   const x = 0.8 + i * 4.0;
   circ(s, x, 4.95, 1.05, i === 2 ? C.accent2 : C.accent1, "회차-원" + (i + 1));
   T(s, w[0], { x, y: 4.95, w: 1.05, h: 1.05, fontSize: 34, bold: true, color: i === 2 ? C.background1 : C.text1, align: "center", valign: "middle" });
@@ -45,8 +45,8 @@ T(s, "모임 목표", { x: 0.9, y: 1.35, w: 1.7, h: 0.9, fontSize: 18, bold: tru
 T(s, "3회 과정을 지나면, 스페인 미술에 대해 설명할 수 있어요.", { x: 2.7, y: 1.35, w: 9.9, h: 0.9, fontSize: 24, bold: true, color: C.background1, valign: "middle" });
 const cur = [
   ["1", "12/16 (수) · 책", "화가 세 명 얼굴부터 익히기", "《나는 스페인 미술관의 도슨트입니다》 이안", "발제 · 그림 읽기 · 구분 게임", "키워드 카드 3장", false],
-  ["2", "12/30 (수) · 책", "가톨릭과 이슬람, 그림에 남은 흔적", "《스페인, 역사와 미술을 보다》 김영욱", "토론 · 시대 지도 · 위시리스트", "위시 3점 · 티켓", false],
-  ["3", "1/13 (수) · 전시", "각자 보고, 저녁에 모여 3분 해설", "관람 티켓 제공 · 큐레이터 게스트(섭외 중)", "큐레이터 토크 · 간식 · 발표", "나의 한 점 해설", true]];
+  ["2", "12/23 (수) · 책", "가톨릭과 이슬람, 그림에 남은 흔적", "《스페인, 역사와 미술을 보다》 김영욱", "토론 · 시대 지도 · 위시리스트", "위시 3점 · 티켓", false],
+  ["3", "12/30 (수) · 전시", "각자 보고, 저녁에 모여 3분 해설", "관람 티켓 제공 · 큐레이터 게스트(섭외 중)", "큐레이터 토크 · 간식 · 발표", "나의 한 점 해설", true]];
 cur.forEach((c, i) => {
   const x = 0.6 + i * 4.125, hi = c[6];
   card(s, x, 2.5, 3.9, 4.25, hi ? C.text1 : C.background2, "회차카드-" + c[0]);
@@ -65,7 +65,7 @@ s = pres.addSlide({ masterName: "LIGHT" });
 s.addText("1·2회차 시간표: 19:00~21:30", { placeholder: "title" });
 const tt = [
   ["1회차 · 12/16 (수)", "화가 세 명 얼굴부터", [[15, "체크인 · 자기평가"], [40, "화가별 발제"], [10, "휴식"], [35, "그림 한 장 읽기"], [25, "화가 구분 게임"], [25, "카드 작성 · 정리"]]],
-  ["2회차 · 12/30 (수)", "가톨릭과 이슬람", [[10, "체크인 · 카드 공유"], [35, "맥락 토론"], [10, "휴식"], [35, "시대 구분 지도"], [35, "관람 위시리스트"], [25, "티켓 · 미션 안내"]]]];
+  ["2회차 · 12/23 (수)", "가톨릭과 이슬람", [[10, "체크인 · 카드 공유"], [35, "맥락 토론"], [10, "휴식"], [35, "시대 구분 지도"], [35, "관람 위시리스트"], [25, "티켓 · 미션 안내"]]]];
 tt.forEach((c, i) => {
   const x = 0.6 + i * 6.15;
   card(s, x, 1.4, 6.0, 5.3, C.background2, "시간표-패널-" + i);
@@ -84,8 +84,8 @@ s.addNotes(NOTES[2]);
 s = pres.addSlide({ masterName: "LIGHT" });
 s.addText("3회차 시간표: A안과 B안", { placeholder: "title" });
 const ab = [
-  ["A안 · 큐레이터가 오시면", "1/13 (수) 19:00~21:30", [[15, "체크인 · 간식"], [50, "큐레이터 토크 · 질문"], [10, "휴식"], [25, "3분 해설 초안"], [40, "해설 발표"], [10, "자기평가 · 설문"]], C.text1, C.accent1, C.background1],
-  ["B안 · 못 모시면", "큐레이터 확정 기한 12/30", [[15, "체크인 · 간식"], [30, "미션 카드 후기"], [10, "휴식"], [30, "해설 초안 · 짝 연습"], [50, "해설 발표"], [15, "설문 · 정리"]], C.accent2, C.background1, C.background1]];
+  ["A안 · 큐레이터가 오시면", "12/30 (수) 19:00~21:30", [[15, "체크인 · 간식"], [50, "큐레이터 토크 · 질문"], [10, "휴식"], [25, "3분 해설 초안"], [40, "해설 발표"], [10, "자기평가 · 설문"]], C.text1, C.accent1, C.background1],
+  ["B안 · 못 모시면", "큐레이터 확정 기한 12/23", [[15, "체크인 · 간식"], [30, "미션 카드 후기"], [10, "휴식"], [30, "해설 초안 · 짝 연습"], [50, "해설 발표"], [15, "설문 · 정리"]], C.accent2, C.background1, C.background1]];
 ab.forEach((c, i) => {
   const x = 0.6 + i * 6.15;
   card(s, x, 1.4, 6.0, 5.3, c[3], "안-패널-" + i);
@@ -103,7 +103,7 @@ s.addNotes(NOTES[2]);
 // ===== 5 3회차 진행
 s = pres.addSlide({ masterName: "LIGHT" });
 s.addText("3회차: 관람은 각자, 저녁에는 같이", { placeholder: "title" });
-[["12/30", "티켓과 미션 카드 받기"], ["1/13 낮 또는 미리", "각자 전시 보기"], ["1/13 19:00", "같은 공간에 모이기"]].forEach((f, i) => {
+[["12/23", "티켓과 미션 카드 받기"], ["12/30 낮 또는 미리", "각자 전시 보기"], ["12/30 19:00", "같은 공간에 모이기"]].forEach((f, i) => {
   const x = 0.6 + i * 4.125, hi = i === 2;
   card(s, x, 1.4, 3.9, 1.9, hi ? C.text1 : C.background2, "흐름카드-" + i);
   T(s, f[0], { x: x + 0.3, y: 1.6, w: 3.4, h: 0.45, fontSize: 20, bold: true, color: hi ? C.accent1 : C.accent2 });
@@ -111,7 +111,7 @@ s.addText("3회차: 관람은 각자, 저녁에는 같이", { placeholder: "titl
   if (i < 2) T(s, "→", { x: x + 3.9, y: 1.95, w: 0.225, h: 0.7, fontSize: 24, bold: true, color: C.text2, align: "center", valign: "middle" });
 });
 card(s, 0.6, 3.6, 12.15, 1.5, C.accent2, "큐레이터-배경");
-T(s, "큐레이터는 12/30까지 확정하고, 못 모시면 B안으로 갑니다", { x: 1.0, y: 3.6, w: 11.4, h: 0.9, fontSize: 28, bold: true, color: C.background1, valign: "middle" });
+T(s, "큐레이터는 12/23까지 확정하고, 못 모시면 B안으로 갑니다", { x: 1.0, y: 3.6, w: 11.4, h: 0.9, fontSize: 28, bold: true, color: C.background1, valign: "middle" });
 T(s, "발표 때 그림을 보여줄 화면을 준비합니다", { x: 1.0, y: 4.45, w: 11.4, h: 0.5, fontSize: 20, color: C.background1, valign: "middle" });
 T(s, "간식 후보", { x: 0.6, y: 5.55, w: 2.0, h: 0.6, fontSize: 20, bold: true, color: C.accent2, valign: "middle" });
 ["추로스·초콜라테", "토르티야", "하몽·치즈 타파스", "무알코올 상그리아"].forEach((m, i) => {
@@ -129,7 +129,7 @@ const X0 = 1.2, Y0 = 5.6, PX = 0.36, yv = (v) => Y0 - PX * v;
 line(s, X0, 1.95, 0, Y0 - 1.95, C.text2, 1.25, "세로축"); line(s, X0, Y0, 6.8, 0, C.text2, 1.25, "가로축");
 [[0, "0"], [5, "5만"], [10, "10만"]].forEach((r) => T(s, r[1], { x: 0.45, y: yv(r[0]) - 0.15, w: 0.65, h: 0.3, fontSize: 14, color: C.text2, align: "right", valign: "middle" }));
 T(s, "회당 가격", { x: 0.6, y: 1.5, w: 2.0, h: 0.35, fontSize: 16, bold: true, color: C.text2 });
-[["1회", 2.1], ["4주", 3.5], ["3개월", 5.7], ["4개월", 7.3]].forEach((r) => T(s, r[0], { x: r[1] - 0.5, y: Y0 + 0.08, w: 1.0, h: 0.32, fontSize: 16, color: C.text2, align: "center" }));
+[["1회", 2.1], ["2주", 3.5], ["3개월", 5.7], ["4개월", 7.3]].forEach((r) => T(s, r[0], { x: r[1] - 0.5, y: Y0 + 0.08, w: 1.0, h: 0.32, fontSize: 16, color: C.text2, align: "center" }));
 T(s, "약정 기간 · 몰입 깊이 →", { x: 4.0, y: Y0 + 0.5, w: 4.0, h: 0.32, fontSize: 16, bold: true, color: C.text2, align: "right" });
 const cap = (cx, lo, hi, n) => s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: cx - 0.25, y: yv(hi), w: 0.5, h: Math.max(yv(lo) - yv(hi), 0.3), rectRadius: 0.25, fill: { color: C.accent3 }, line: { type: "none" }, objectName: "범위-" + n });
 cap(1.7, 1.8, 8, "원데이"); cap(2.5, 1.4, 2.3, "전시"); cap(5.7, 4.3, 5.8, "정규"); cap(7.3, 6.3, 10, "트레바리");
@@ -141,7 +141,7 @@ lab("문득클럽 (우리)", "약 2.5만", 4.1, yv(2.5) - 0.3, 2.4, "left", C.ac
 T(s, "가격은 제공 자료 기준입니다. 공식 안내로 다시 확인하세요.", { x: 0.6, y: 6.5, w: 7.4, h: 0.3, fontSize: 14, color: C.text2 });
 card(s, 8.3, 1.45, 4.45, 5.1, C.text1, "우리모임-배경");
 T(s, "우리 모임", { x: 8.6, y: 1.65, w: 3.9, h: 0.5, fontSize: 26, bold: true, color: C.background1 });
-[["가격", "3회 76,000원\n파일럿 특가"], ["기간", "격주 수요일, 3회"], ["대상", "서초 인근 직장인,\n미술이 처음인 사람"]].forEach((r, i) => {
+[["가격", "3회 76,000원\n파일럿 특가"], ["기간", "매주 수요일, 3회"], ["대상", "서초 인근 직장인,\n미술이 처음인 사람"]].forEach((r, i) => {
   const y = 2.45 + i * 1.4;
   T(s, r[0], { x: 8.6, y, w: 3.9, h: 0.35, fontSize: 18, bold: true, color: C.accent1 });
   T(s, r[1], { x: 8.6, y: y + 0.4, w: 3.9, h: 0.9, fontSize: 22, color: C.background1 });
@@ -186,7 +186,7 @@ T(s, [{ text: "어디서 모으나", options: { bold: true, fontSize: 26 } }, { 
 });
 card(s, 7.7, 3.05, 5.05, 3.65, C.text1, "모집글-배경");
 T(s, "모집글에 넣을 것", { x: 8.0, y: 3.2, w: 4.5, h: 0.5, fontSize: 26, bold: true, color: C.background1 });
-T(s, ["미술이 처음이어도 신청 가능", "격주 수요일 3회, 전시는 각자 관람", "76,000원, 10명 한정, 티켓 포함", "진행자 소개와 환불 규정 공개"].map((t, j, a) => ({ text: t, options: { bullet: true, breakLine: j < a.length - 1 } })),
+T(s, ["미술이 처음이어도 신청 가능", "매주 수요일 3회, 전시는 각자 관람", "76,000원, 10명 한정, 티켓 포함", "진행자 소개와 환불 규정 공개"].map((t, j, a) => ({ text: t, options: { bullet: true, breakLine: j < a.length - 1 } })),
   { x: 8.0, y: 3.85, w: 4.55, h: 2.7, fontSize: 22, color: C.background1, paraSpaceAfter: 10 });
 s.addNotes(NOTES[6]);
 

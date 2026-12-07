@@ -78,7 +78,7 @@ quiz.forEach((q, i) => { const col = Math.floor(i / 8), row = i % 8; T(s, [{ tex
 
 // 25 다음
 s = pres.addSlide({ masterName: "LIGHT" }); s.addText("2회차 안내", { placeholder: "title" });
-T(s, ["12/30 (수) 19:00", "책: 《스페인, 역사와 미술을 보다》", "읽으면서 연도 5개를 메모해 오세요", "관람 티켓과 미션 카드를 받습니다"].map((t, j, a) => ({ text: t, options: { bullet: true, breakLine: j < a.length - 1 } })), { x: 0.9, y: 1.7, w: 11.5, h: 4.0, fontSize: 30, paraSpaceAfter: 18 });
+T(s, ["12/23 (수) 19:00", "책: 《스페인, 역사와 미술을 보다》", "읽으면서 연도 5개를 메모해 오세요", "관람 티켓과 미션 카드를 받습니다"].map((t, j, a) => ({ text: t, options: { bullet: true, breakLine: j < a.length - 1 } })), { x: 0.9, y: 1.7, w: 11.5, h: 4.0, fontSize: 30, paraSpaceAfter: 18 });
 s.addNotes("읽을 범위는 week2_discussion.md 참고. 쪽수는 책을 펴서 확인 후 안내.");
 
 (async () => { await pres.writeFile({ fileName: "week1_screen_raw.pptx" }); await applyTheme("week1_screen_raw.pptx", THEME); console.log("done"); })();
