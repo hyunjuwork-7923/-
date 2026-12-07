@@ -29,6 +29,7 @@
 - `spain_art_club_for_curator.pptx`: 큐레이터 발송용 3쪽 (수지·B안 제외, 발표자 노트 삭제)
 - `curator_proposal.docx` / `.pdf`: 큐레이터 초청 제안서 (노란 칸을 채워야 함)
 - `recruit_post.md`: 모집글 (소개글, 인스타 캡션)
+- `discussion/week1_cuesheet.docx` / `.pdf`: 1회차 큐시트(오픈 18:30, 오프닝 20분 추가, 발제 35분, 노란 칸 채워야 함)
 - `instagram/`: 자주 묻는 질문 카드 5장 + 캡션
 - `discussion/week1_discussion.md`, `week2_discussion.md`: 1·2회차 읽을 범위와 발제문 (쪽수는 책에서 확인 필요). 2회차에는 시대 구분 지도(`week2_timeline.png`/`.pdf`)가 같이 있음
 - `_build/`: 만드는 데 쓴 스크립트 (신경 쓰지 않아도 됩니다)
