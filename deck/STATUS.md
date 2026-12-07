@@ -30,9 +30,14 @@
 - `curator_proposal.docx` / `.pdf`: 큐레이터 초청 제안서 (노란 칸을 채워야 함)
 - `recruit_post.md`: 모집글 (소개글, 인스타 캡션)
 - `discussion/week1_cuesheet.docx` / `.pdf`: 1회차 큐시트(오픈 18:30, 오프닝 20분 추가, 발제 35분, 노란 칸 채워야 함)
+- `discussion/week1_screen.pptx`: 1회차 화면 자료 25장(오늘 순서, 화가 소개, 그림 읽기, 화가 구분 게임 15장, 정답). **도판 칸은 비어 있음**
+- `discussion/week1_low_reading.docx` / `.pdf`: 읽은 사람이 적을 때 쓰는 진행 방식과 화가 세 명 한 장 요약
 - `instagram/`: 자주 묻는 질문 카드 5장 + 캡션
 - `discussion/week1_discussion.md`, `week2_discussion.md`: 1·2회차 읽을 범위와 발제문 (쪽수는 책에서 확인 필요). 2회차에는 시대 구분 지도(`week2_timeline.png`/`.pdf`)가 같이 있음
 - `_build/`: 만드는 데 쓴 스크립트 (신경 쓰지 않아도 됩니다)
+
+## 막힌 것
+- 화가 구분 게임 도판 18점(소개 3 + 게임 15): 위키미디어 호스트는 허용했지만, 이미지를 대량으로 받는 명령이 자동 승인에서 거부되어 못 받음. 사용자가 방법을 정해야 함
 
 ## 아직 반영하지 않은 것
 - 모집글의 자주 묻는 질문 (recruit_post.md에 아직 없음)
